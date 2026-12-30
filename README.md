@@ -1,5 +1,8 @@
 # AvioWeave Warp
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 See the `project-naming` convention:
 this name passed a quick collision check but hasn't been signed off.
 
